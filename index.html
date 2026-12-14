@@ -163,34 +163,6 @@
 </style>
 <style>
   header.site nav{padding:0 16px}
-  .tbl{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--ink);font-size:16px}
-  .tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1.5px solid var(--line);vertical-align:top}
-  .tbl th{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.05em;font-size:15px;background:var(--ink);color:var(--cream)}
-  .tbl td.n{font-family:"Anton",sans-serif;font-size:22px;color:var(--red);width:36px}
-  .tbl td small{display:block;color:var(--ink-soft);font-size:14px;margin-top:2px}
-  .tbl a{color:var(--red);font-weight:700}
-  .tbl .lock{font-weight:700;color:var(--ink-soft);font-size:14px}
-  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:8px}
-  .part-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:34px 0 12px}
-  .part-head h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:26px;margin:0}
-  .part-head span{color:var(--ink-soft);font-weight:700;font-size:15px}
-  .alert{background:#fff;border:3px solid var(--red);padding:20px 22px;margin:0}
-  .alert b.t{display:block;font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:22px;color:var(--red);margin-bottom:4px}
-  .alert p{margin:6px 0 0}
-  .res{list-style:none;padding:0;margin:10px 0 0}
-  .res li{margin:6px 0;padding-left:22px;position:relative}
-  .res li::before{content:"→";position:absolute;left:0;color:var(--red);font-weight:700}
-  .res a{font-weight:700}
-  .week{display:inline-block;font-family:"Anton",sans-serif;letter-spacing:.1em;font-size:13px;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:3px 9px 2px;margin-bottom:6px}
-  .repo-grid{display:grid;gap:14px}
-  .repo{background:#fff;border:2px solid var(--ink);padding:18px 18px;text-decoration:none;display:block}
-  .repo:hover{border-color:var(--red)}
-  .repo .nm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:700;font-size:15px;color:var(--red);word-break:break-all}
-  .repo .st{float:right;font-weight:700;font-size:14px;color:var(--ink-soft);margin-left:8px}
-  .repo p{margin:6px 0 0;color:var(--ink-soft);font-size:16px}
-  @media (min-width:760px){.repo-grid{grid-template-columns:1fr 1fr}}
-</style>
-<style>
   .stats{display:grid;gap:0;border:2px solid var(--ink);background:#fff}
   .stats div{padding:20px 20px;border-bottom:2px solid var(--ink)}
   .stats div:last-child{border-bottom:0;background:var(--red);color:var(--cream)}
@@ -205,12 +177,51 @@
   .up em{color:#2F7A3B} .down em{color:var(--red)}
   .compare h4{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:15px;margin:14px 0 0;color:var(--ink-soft)}
   .compare h4:first-of-type{margin-top:6px}
-  .skill-num{font-family:"Anton",sans-serif;text-transform:uppercase;color:var(--red);font-size:15px;letter-spacing:.1em}
+  .skill-num{font-family:"Anton",sans-serif;color:var(--red);font-size:15px;letter-spacing:.1em;text-transform:uppercase}
   .tagbox .res{margin-top:4px}
-  .tagbox .res a{color:var(--red)}
+  .tagbox .res a,.proj a{color:var(--red)}
   .proj-steps{margin:10px 0 0;padding-left:22px}
   .proj-steps li{margin:6px 0}
   .track{display:block;margin-top:10px;padding:10px 14px;background:var(--cream-2);border-left:4px solid var(--red);font-size:16px}
+  .res{list-style:none;padding:0;margin:10px 0 0}
+  .res li{margin:6px 0;padding-left:22px;position:relative}
+  .res li::before{content:"→";position:absolute;left:0;color:var(--red);font-weight:700}
+  .res a{font-weight:700}
+  .week{display:inline-block;font-family:"Anton",sans-serif;letter-spacing:.1em;font-size:13px;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:3px 9px 2px;margin-bottom:6px}
+  .part-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:30px 0 12px}
+  .part-head h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;margin:0}
+  .part-head span{color:var(--ink-soft);font-weight:700;font-size:15px}
+  .wk dl{margin:8px 0 0}
+  .wk dt{font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:14px;color:var(--red);margin-top:10px}
+  .wk dd{margin:2px 0 0}
+  .proj{background:#fff;border:3px solid var(--ink);padding:26px 20px;margin:0 0 30px}
+  .proj .ptag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .proj .ptag span{font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;padding:4px 9px 3px;background:var(--ink);color:var(--cream)}
+  .proj .ptag span.r{background:var(--red)}
+  .proj h3{font-size:clamp(34px,7.5vw,54px);margin:4px 0 10px;line-height:1}
+  .proj .one{font-size:clamp(18px,2.4vw,21px);margin:0 0 16px}
+  .proj h4{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:20px;margin:24px 0 6px}
+  .proj .pwhy{background:var(--cream-2);border-left:4px solid var(--red);padding:12px 16px;margin:0}
+  .learn{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+  .learn li{padding:10px 12px 10px 38px;background:var(--cream);position:relative;font-size:16px}
+  .learn li::before{content:"✓";position:absolute;left:12px;top:9px;color:var(--red);font-weight:700}
+  @media (min-width:760px){.learn{grid-template-columns:1fr 1fr}}
+  .mile{list-style:none;padding:0;margin:6px 0 0;border:2px solid var(--ink)}
+  .mile li{padding:12px 14px;border-bottom:1.5px solid var(--line)}
+  .mile li:last-child{border-bottom:0}
+  .mile b{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-right:6px}
+  .proj .code{margin:8px 0 6px}
+  .proj .code pre{font-size:13.5px}
+  .proj p code,.proj li code,.tagbox code,.wk code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;background:var(--cream-2);padding:1px 5px;word-break:break-word}
+  .warn{background:#fff;border:3px solid var(--red);padding:14px 16px;margin:14px 0 0;font-size:16px}
+  .warn b{color:var(--red)}
+  .pick{display:grid;gap:0;border:2px solid var(--ink);background:#fff;margin-bottom:26px}
+  .pick a{display:block;padding:16px 18px;border-bottom:2px solid var(--ink);text-decoration:none;color:var(--ink)}
+  .pick a:last-child{border-bottom:0}
+  .pick a:hover{background:var(--cream-2)}
+  .pick b{display:block;font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red)}
+  .pick span{font-size:15.5px;color:var(--ink-soft)}
+  @media (min-width:760px){.pick{grid-template-columns:repeat(3,1fr)}.pick a{border-bottom:0;border-right:2px solid var(--ink)}.pick a:last-child{border-right:0}}
 </style>
 </head>
 <body>
@@ -221,7 +232,7 @@
     <a href="#report">The report</a>
     <a href="#skills">Skills</a>
     <a href="#weeks">Weekly plan</a>
-    <a href="#project">Project</a>
+    <a href="#projects">3 projects</a>
   </nav>
 </header>
 
@@ -237,13 +248,13 @@
     </div>
     <span class="tag display">Free guide · Jobs to 2032</span>
     <h1 class="display">89 million more jobs by 2032. Here's what to learn first.</h1>
-    <p class="lede">The World Economic Forum's new Future of Jobs Report says AI will reshape most jobs in the next five years. Here are the AI and tech skills I'd learn first, what to practise each week, and a project you can build in your first month.</p>
+    <p class="lede">The World Economic Forum's new Future of Jobs Report expects AI in 79% of jobs by 2032. Here are the AI and tech skills I'd learn first, exactly what to practise each week, and 3 real projects you can build, each in a month.</p>
     <div class="hero-cta">
       <div class="label">The source: <strong>WEF Future of Jobs Report 2027</strong></div>
       <p>A survey of more than 1,500 employers in 55 economies, covering 2027 to 2032.</p>
       <div class="btn-row">
-        <a class="btn" href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/" target="_blank" rel="noopener">Read the report</a>
-        <a class="btn ghost" href="#weeks">See the 4-week plan</a>
+        <a class="btn" href="#projects">See the 3 projects</a>
+        <a class="btn ghost" href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/" target="_blank" rel="noopener">Read the report</a>
       </div>
     </div>
   </div>
@@ -297,8 +308,23 @@
       </div>
     </div>
 
-    <div class="note" style="margin-top:22px">
-      <b>The line that matters most:</b> out of every 100 workers, <strong>64 will need training by 2032</strong>, up from 59 in the last report. And the number one skill employers want? <strong>AI literacy</strong>. 82% of employers expect to use it more.
+    <div class="tags-grid" style="margin-top:22px">
+      <div class="tagbox">
+        <h4>AI helps growing jobs</h4>
+        <p style="margin:0">Growing roles are more often linked to AI that <strong>supports</strong> the worker. Nearly half of declining roles are linked to <strong>end-to-end automation</strong>. The safest jobs use AI as a tool, with a person in charge.</p>
+      </div>
+      <div class="tagbox">
+        <h4>Training is the gap</h4>
+        <p style="margin:0">Out of every 100 workers, <strong>64 will need training by 2032</strong>, up from 59, and 14 are unlikely to get it. Don't wait for your employer. That's what this guide is for.</p>
+      </div>
+      <div class="tagbox">
+        <h4>Skill number one</h4>
+        <p style="margin:0"><strong>AI literacy</strong> tops the core skills list, followed by AI, automation and data application. 82% of employers expect to use AI literacy more by 2032.</p>
+      </div>
+      <div class="tagbox">
+        <h4>Human skills still win</h4>
+        <p style="margin:0">7 of the top 10 core skills aren't technical. Curiosity and lifelong learning, creative thinking and analytical thinking do the most to help people move from shrinking jobs into growing ones.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -313,12 +339,12 @@
       <div class="tagbox">
         <h4>Digital economy</h4>
         <p>Office, tech and online work. Routine tasks like basic coding, testing, data entry and manual reporting are getting easier to automate.</p>
-        <p style="margin:0"><strong>Focus:</strong> become AI literate. Learn to give AI the right task, build a workflow around it, and spot when its answer is wrong.</p>
+        <p style="margin:0"><strong>Focus:</strong> become AI literate. Learn to give AI the right task, build a workflow around it, and spot when its answer is wrong. <a href="#p1" style="color:var(--red);font-weight:700">Projects 1 and 2</a> are for you.</p>
       </div>
       <div class="tagbox">
         <h4>Physical economy</h4>
-        <p>Nursing, construction, farming, food service and care work. There's still strong demand for people who do the work with their hands and their judgment.</p>
-        <p style="margin:0"><strong>Focus:</strong> get really good at the job itself, then use AI for the bits where it actually helps, like paperwork, notes and planning.</p>
+        <p>Nursing, construction, farming, care work, teaching. There's still strong demand for people who do the work with their hands and their judgment.</p>
+        <p style="margin:0"><strong>Focus:</strong> get really good at the job itself, then use AI for the bits where it actually helps, like paperwork, notes and planning. <a href="#p3" style="color:var(--red);font-weight:700">Project 3</a> is for you.</p>
       </div>
     </div>
   </div>
@@ -329,7 +355,7 @@
   <div class="wrap">
     <span class="eyebrow">Part 03 · The skills</span>
     <h2 class="display">The AI and tech skills I'd learn first</h2>
-    <p class="intro">In this order. Skills 1 to 3 are for everyone. Add 4 to 6 if you're going into the digital economy. Every course below is free.</p>
+    <p class="intro">In this order. Skills 1 to 3 are for everyone. Add 4 to 6 if you're going into the digital economy. Every course below is free. Each skill ends with a test, so you know when you've actually got it.</p>
 
     <div class="tags-grid">
       <div class="tagbox">
@@ -341,31 +367,37 @@
           <li><a href="https://www.elementsofai.com/" target="_blank" rel="noopener">Elements of AI</a> (University of Helsinki, free, no maths or coding)</li>
           <li><a href="https://openai.com/academy/" target="_blank" rel="noopener">OpenAI Academy</a> (free courses and videos)</li>
         </ul>
+        <span class="track"><strong>You've got it when:</strong> you can explain to a friend why AI sometimes makes things up, and which tasks you'd never hand to it.</span>
       </div>
       <div class="tagbox">
         <span class="skill-num">Skill 02</span>
         <h4>Giving AI the right task</h4>
-        <p>Tell it who it's helping, what you need, the context it can't guess, and what a good answer looks like. Use the prompt template in Part 05.</p>
+        <p>Tell it who it's helping, what you need, the context it can't guess, and what a good answer looks like. Ask for the shape you want: a table, a checklist, JSON.</p>
         <ul class="res">
           <li><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> (free courses on prompting and working with AI)</li>
         </ul>
+        <span class="track"><strong>You've got it when:</strong> your first prompt usually gets a usable answer, without three rounds of "no, I meant…".</span>
       </div>
       <div class="tagbox">
         <span class="skill-num">Skill 03</span>
         <h4>Spotting when AI is wrong</h4>
-        <p>AI can sound sure and still be wrong. Learn to check facts, numbers and sources before you use an answer.</p>
+        <p>AI can sound sure and still be wrong. Learn to check facts, numbers and sources, and to test AI on things you already know the answer to.</p>
         <ul class="res">
           <li><a href="https://academy.claude.com/courses/ai-capabilities-and-limitations" target="_blank" rel="noopener">AI Capabilities and Limitations</a> (Anthropic, free)</li>
+          <li><a href="https://academy.claude.com/courses/introduction-to-evals" target="_blank" rel="noopener">Introduction to evals</a> (Anthropic, free: how to measure AI quality)</li>
         </ul>
+        <span class="track"><strong>You've got it when:</strong> you can say how often an AI tool is right on your kind of task, as a number. <a href="#p1">Project 1</a> teaches this.</span>
       </div>
       <div class="tagbox">
         <span class="skill-num">Skill 04</span>
         <h4>Building AI workflows</h4>
-        <p>Connect AI to the tools you already use so a task runs the same way every time. Process automation specialists are one of the fastest-growing jobs (+43%).</p>
+        <p>Connect AI to the tools you already use so a task runs the same way every time: a trigger, an AI step, a check, an output. Process automation specialists are one of the fastest-growing jobs (+43%).</p>
         <ul class="res">
-          <li><a href="https://n8n.io/" target="_blank" rel="noopener">n8n</a> (open-source workflow builder)</li>
+          <li><a href="https://n8n.io/" target="_blank" rel="noopener">n8n</a> (workflow builder, free to self-host)</li>
           <li><a href="https://zapier.com/" target="_blank" rel="noopener">Zapier</a> (no-code automation, has a free plan)</li>
+          <li><a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener">Building effective agents</a> (Anthropic's guide to workflow patterns)</li>
         </ul>
+        <span class="track"><strong>You've got it when:</strong> one boring task in your week now runs by itself. <a href="#p2">Project 2</a> teaches this.</span>
       </div>
       <div class="tagbox">
         <span class="skill-num">Skill 05</span>
@@ -376,16 +408,14 @@
           <li><a href="https://www.kaggle.com/learn/pandas" target="_blank" rel="noopener">Kaggle Learn: Pandas</a> (free)</li>
           <li><a href="https://www.kaggle.com/learn/intro-to-sql" target="_blank" rel="noopener">Kaggle Learn: Intro to SQL</a> (free)</li>
         </ul>
+        <span class="track"><strong>You've got it when:</strong> you can take a messy spreadsheet and answer "what changed this month and why" without AI doing the maths.</span>
       </div>
       <div class="tagbox">
         <span class="skill-num">Skill 06</span>
         <h4>Security and privacy basics</h4>
-        <p>Know what you should never paste into an AI tool: passwords, customer data, patient details, company secrets. Security management specialists are one of the fastest-growing jobs in the report (+44%).</p>
+        <p>Know what you should never paste into an AI tool: passwords, customer data, patient details, company secrets. Know where your data goes, and how to keep API keys out of your code. Security management specialists are one of the fastest-growing jobs in the report (+44%).</p>
+        <span class="track"><strong>You've got it when:</strong> before you use any AI tool, you can say where your data goes and who can see it. <a href="#p3">Project 3</a> teaches this.</span>
       </div>
-    </div>
-
-    <div class="note" style="margin-top:18px">
-      <b>Don't skip the human skills.</b> 7 of the WEF's top 10 core skills aren't technical: resilience, analytical thinking, creativity, collaboration, curiosity and leadership. AI makes these worth more, not less.
     </div>
   </div>
 </section>
@@ -395,73 +425,316 @@
   <div class="wrap">
     <span class="eyebrow">Part 04 · Your first month</span>
     <h2 class="display">What to practise each week</h2>
-    <p class="intro">About 30 minutes a day. Each week has one thing to learn and one thing to practise on your real work, studies or job search.</p>
+    <p class="intro">About 30 minutes a day. Every week has something to learn, a short daily drill on your real work, studies or job search, and a weekend build that moves your project forward.</p>
 
     <ol class="steps">
-      <li><div>
+      <li><div class="wk">
         <span class="week">Week 1</span>
-        <h4>Learn how AI works</h4>
-        <p>Take the AI Fluency course or Elements of AI. Then use AI every day for one real task: an email, a study note, a plan.</p>
-        <p><strong>Practise:</strong> write down one thing AI did well and one thing it got wrong, every day.</p>
-        <span class="track"><strong>Physical economy:</strong> use AI to explain one topic from your field in simple words, then check it against your textbook or trainer.</span>
+        <h4>Learn how AI really works</h4>
+        <dl>
+          <dt>Learn</dt><dd>AI Fluency or Elements of AI (skill 1).</dd>
+          <dt>Daily drill · "same question, 3 ways"</dt><dd>Ask one real question three times: a lazy one-line prompt, the 5-part brief from Prompt 1 below, and the brief plus an example of a good answer. Write down which won and why.</dd>
+          <dt>Weekend build</dt><dd>Pick your project and do its Week 1 step.</dd>
+        </dl>
+        <span class="track"><strong>Physical economy:</strong> ask AI to explain one topic from your field, then check it against your textbook, trainer or workplace rules.</span>
       </div></li>
-      <li><div>
+      <li><div class="wk">
         <span class="week">Week 2</span>
         <h4>Give AI the right task</h4>
-        <p>Use the "right task" prompt in Part 05 for every request. Compare the answer with what you got from a one-line prompt.</p>
-        <p><strong>Practise:</strong> save your three best prompts in a note. These become your personal prompt library.</p>
-        <span class="track"><strong>Physical economy:</strong> turn your rough notes into a clean report, handover or checklist. Remove names and personal details first.</span>
+        <dl>
+          <dt>Learn</dt><dd>One Claude Academy course on prompting (skill 2).</dd>
+          <dt>Daily drill · "delegate one thing"</dt><dd>Hand AI one real task a day using Prompt 1. Twice this week, ask for a fixed shape, a table or JSON, so you get used to structured answers. Save your best prompts in one note: your prompt library.</dd>
+          <dt>Weekend build</dt><dd>Your project's Week 2 step.</dd>
+        </dl>
+        <span class="track"><strong>Physical economy:</strong> turn rough notes into a clean report, handover or checklist. Remove names and personal details first.</span>
       </div></li>
-      <li><div>
+      <li><div class="wk">
         <span class="week">Week 3</span>
-        <h4>Check AI's work</h4>
-        <p>Take the AI Capabilities and Limitations course. Run the "check this answer" prompt in Part 05 on everything important.</p>
-        <p><strong>Practise:</strong> find three facts or numbers AI got wrong and check them against the original source.</p>
-        <span class="track"><strong>Physical economy:</strong> check every AI suggestion against your workplace rules and your own training. You're the expert, not the AI.</span>
+        <h4>Catch AI being wrong</h4>
+        <dl>
+          <dt>Learn</dt><dd>AI Capabilities and Limitations, then Introduction to evals (skill 3).</dd>
+          <dt>Daily drill · "catch three"</dt><dd>Ask AI about something you know really well. Ask it for sources and open them. Ask the same question twice and compare. Check every number yourself. Aim to catch three mistakes this week and note what kind each one was: made up, outdated, wrong maths or overconfident.</dd>
+          <dt>Weekend build</dt><dd>Your project's Week 3 step.</dd>
+        </dl>
+        <span class="track"><strong>Physical economy:</strong> check every AI suggestion against your training. You're the expert, not the AI.</span>
       </div></li>
-      <li><div>
+      <li><div class="wk">
         <span class="week">Week 4</span>
-        <h4>Build your first project</h4>
-        <p>Pick one project from Part 05 and finish it. Digital economy: build the workflow. Physical economy: build your paperwork helper.</p>
-        <p><strong>Practise:</strong> use it for real for at least three days, then fix what didn't work.</p>
-        <span class="track"><strong>Then:</strong> keep going with Skills 4 to 6, one per month.</span>
+        <h4>Build a workflow</h4>
+        <dl>
+          <dt>Learn</dt><dd>Read Building effective agents and try n8n or Zapier (skill 4).</dd>
+          <dt>Daily drill · "map one task"</dt><dd>Pick a task you repeat every week. Write it as steps: what starts it, what goes in, what AI does, who checks it, what comes out. Then automate the smallest step.</dd>
+          <dt>Weekend build</dt><dd>Finish your project and write it up (see "Show it off" in each project).</dd>
+        </dl>
+        <span class="track"><strong>Then:</strong> do another project in month 2, and the third in month 3. Add skills 5 and 6 as you go.</span>
       </div></li>
     </ol>
   </div>
 </section>
 
-<!-- PROJECT -->
-<section class="block" id="project">
+<!-- PROJECTS -->
+<section class="block" id="projects">
   <div class="wrap">
-    <span class="eyebrow">Part 05 · Your first-month project</span>
-    <h2 class="display">Build one of these</h2>
-    <p class="intro">Pick the one that fits your path. Both use only free tools and the prompts below.</p>
+    <span class="eyebrow">Part 05 · The projects</span>
+    <h2 class="display">3 projects you'll actually learn from</h2>
+    <p class="intro">No dashboards, no calculators. Each one is a real tool you'll use, and each teaches one of the core skills from the report. Pick one for your first month. Every project has a no-code route and a coding route.</p>
 
-    <div class="tags-grid">
-      <div class="tagbox">
-        <h4>Digital: a weekly report on autopilot</h4>
-        <p>Manual reporting is one of the tasks getting automated, so automate one yourself.</p>
-        <ol class="proj-steps">
-          <li>Put your data in a Google Sheet: your job applications, study hours, sales, or any numbers you track.</li>
-          <li>Use the "weekly report" prompt below to get a summary from Claude or ChatGPT.</li>
-          <li>Run the "check this answer" prompt on the summary and fix anything wrong.</li>
-          <li>Connect it with n8n or Zapier so it runs every week.</li>
-          <li>Write up what it does and how much time it saves. That's your portfolio piece.</li>
-        </ol>
-      </div>
-      <div class="tagbox">
-        <h4>Physical: a paperwork helper</h4>
-        <p>For nursing, construction, teaching, care or retail. AI handles the writing, you handle the work.</p>
-        <ol class="proj-steps">
-          <li>List the paperwork you do every week: handovers, reports, checklists, lesson plans.</li>
-          <li>Write one prompt for each, using the "paperwork helper" prompt below.</li>
-          <li>Save them in one note on your phone with an example of a good result.</li>
-          <li>Use them for a week. Check every result yourself before it goes anywhere.</li>
-          <li>Never paste patient names, customer details or anything your employer says is private.</li>
-        </ol>
-      </div>
+    <div class="pick">
+      <a href="#p1"><b>01 · AI Lie Detector</b><span>Measure how often AI is wrong, then fix it. Teaches skill 3.</span></a>
+      <a href="#p2"><b>02 · Job Scout Agent</b><span>An AI workflow that finds and scores jobs for you. Teaches skill 4.</span></a>
+      <a href="#p3"><b>03 · Voice-to-Handover</b><span>Speak your notes, get a clean report. Teaches skill 6.</span></a>
     </div>
 
+    <!-- PROJECT 1 -->
+    <article class="proj" id="p1">
+      <div class="ptag"><span class="r">Project 01</span><span>Digital economy</span><span>Beginner friendly</span></div>
+      <h3 class="display">The AI Lie Detector</h3>
+      <p class="one">Build a test that measures how often AI gets your subject wrong, then change your prompt until the score goes up, and prove it with numbers.</p>
+      <p class="pwhy"><strong>Why this one:</strong> "spot when its answer is wrong" is the skill most people skip. Companies call this an <strong>eval</strong>, short for evaluation, and it's how AI teams decide whether a tool is ready to use. Very few beginners can show one in their portfolio.</p>
+
+      <h4>What you'll learn</h4>
+      <ul class="learn">
+        <li>How to build a test set: questions with known, checkable answers</li>
+        <li>The 4 kinds of AI mistakes: made up, outdated, wrong maths, overconfident</li>
+        <li>Grounding: giving AI the source so it stops guessing</li>
+        <li>Teaching AI to say "I don't know" instead of inventing an answer</li>
+        <li>Using AI to grade AI, and checking the grader is fair</li>
+        <li>Measuring improvement with a score, not a feeling</li>
+      </ul>
+
+      <h4>Tools</h4>
+      <ul class="res">
+        <li>Claude or ChatGPT (the free plans work for the no-code route)</li>
+        <li>Google Sheets for your test set and scores</li>
+        <li>Coding route: <a href="https://github.com/promptfoo/promptfoo" target="_blank" rel="noopener">promptfoo</a>, an open-source tool for testing prompts (MIT licence, 28K+ stars on GitHub). It needs an AI API key, which is paid per use.</li>
+      </ul>
+
+      <h4>Build it in 4 weeks</h4>
+      <ol class="mile">
+        <li><b>Week 1</b>Pick a subject you know well: your course notes, a company's help pages, your workplace rules, a sport, a law. Write <strong>25 questions</strong> with the correct answer and where you checked it. Make 5 of them trick questions whose answer is <em>not</em> in your source, to see if AI admits it doesn't know.</li>
+        <li><b>Week 2</b>Ask AI all 25 questions with a plain prompt (version 1). Grade each answer in your sheet: correct, partly right, wrong, or made up. Work out your score. This is your baseline.</li>
+        <li><b>Week 3</b>Write version 2: paste in the source text and tell AI to answer only from it, and to say "not in the source" if it can't. Run the 25 again and compare scores. Look hard at what's still wrong.</li>
+        <li><b>Week 4</b>Let AI do the grading with the grading prompt below, then grade 10 answers yourself and see where the AI grader disagrees with you. Coding route: automate the whole test with promptfoo. Write up your before-and-after.</li>
+      </ol>
+
+      <h4>Starter kit</h4>
+      <div class="part-head" style="margin-top:12px"><h3>Your test set</h3><span>golden_set.csv</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>question,__expected
+"What is the late-submission penalty in my course?","llm-rubric: Says 10% per day, up to 3 days"
+"Who approves annual leave over 5 days?","llm-rubric: Says the department head"
+"What is the refund policy for gift cards?","llm-rubric: Says this is not covered in the source"</pre></div>
+      <p class="trans">Swap in your own 25 questions. The <code>__expected</code> column is the format promptfoo reads; in Sheets, it's just your "correct answer" column. The last row is a trick question.</p>
+
+      <div class="part-head"><h3>Grading prompt</h3><span>let AI mark the answers</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>You are a strict examiner. Compare the AI answer with the correct answer.
+
+Question: [question]
+Correct answer: [correct answer]
+AI answer: [AI answer]
+
+Grade it as exactly one of:
+CORRECT - matches the correct answer
+PARTLY - right idea but missing or wrong detail
+WRONG - contradicts the correct answer
+MADE UP - states facts that are not in the correct answer and cannot be checked
+
+Reply with the grade on the first line, then one sentence explaining why.</pre></div>
+
+      <div class="part-head"><h3>Coding route</h3><span>promptfooconfig.yaml</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>description: My AI lie detector
+prompts:
+  - file://prompt_v1.txt
+  - file://prompt_v2.txt
+providers:
+  - anthropic:messages:claude-haiku-5-5
+tests: file://golden_set.csv</pre></div>
+      <p class="trans">Put <code>{{question}}</code> in your prompt files where the question goes. Set your <code>ANTHROPIC_API_KEY</code>, then run <code>npx promptfoo@latest eval</code> and <code>npx promptfoo@latest view</code> to see both prompt versions side by side. Start from the <a href="https://www.promptfoo.dev/docs/getting-started/" target="_blank" rel="noopener">promptfoo getting started guide</a>.</p>
+
+      <h4>Level up</h4>
+      <ul class="res">
+        <li>Test two different AI models on the same 25 questions and compare.</li>
+        <li>Grow it to 100 questions and track your score every time you change the prompt.</li>
+        <li>Read <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents" target="_blank" rel="noopener">Demystifying evals for AI agents</a> (Anthropic) and <a href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener">Your AI product needs evals</a> (Hamel Husain).</li>
+      </ul>
+
+      <h4>Show it off</h4>
+      <p style="margin:0">Post one table: <em>"Prompt v1: 14/25 correct, 4 made up. Prompt v2: 22/25 correct, 0 made up."</em> Add what you changed and the worst mistake you caught. That one post shows AI literacy better than any certificate.</p>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="proj" id="p2">
+      <div class="ptag"><span class="r">Project 02</span><span>Digital economy</span><span>Intermediate</span></div>
+      <h3 class="display">The Job Scout Agent</h3>
+      <p class="one">An AI workflow that checks new job posts twice a day, scores each one against your skills, sends you the best ones with a draft intro, and tells you which skills to learn next.</p>
+      <p class="pwhy"><strong>Why this one:</strong> it's a real automation with a trigger, an AI step, a check and an output, the exact pattern process automation specialists build (+43% by 2032). And it's useful right now: it turns your job search into data about which skills employers want.</p>
+
+      <h4>What you'll learn</h4>
+      <ul class="learn">
+        <li>Reading data from an API and an RSS feed</li>
+        <li>Structured outputs: making AI reply in JSON your workflow can use</li>
+        <li>Triggers and schedules: making things run by themselves</li>
+        <li>Avoiding duplicates and remembering what you've seen</li>
+        <li>Human in the loop: AI drafts, you decide, nothing sends itself</li>
+        <li>API rules, rate limits and the cost of each run</li>
+      </ul>
+
+      <h4>Tools</h4>
+      <ul class="res">
+        <li>No-code route: <a href="https://n8n.io/" target="_blank" rel="noopener">n8n</a>. It's free to self-host (<a href="https://docs.n8n.io/hosting/" target="_blank" rel="noopener">setup docs</a>), and n8n Cloud has a free trial.</li>
+        <li>Coding route: Python, built with <a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener">Claude Code</a> using the build prompt below.</li>
+        <li>Job sources: the <a href="https://remotive.com/api/remote-jobs" target="_blank" rel="noopener">Remotive jobs API</a> and the <a href="https://weworkremotely.com/remote-jobs.rss" target="_blank" rel="noopener">We Work Remotely RSS feed</a>, both free and public</li>
+        <li>An AI model: Claude or OpenAI API (paid per use), or a free local model with <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a></li>
+        <li>Google Sheets to store every job and score</li>
+      </ul>
+      <div class="warn"><b>Play by the rules.</b> Remotive asks you to fetch its jobs at most 4 times a day, link back to the original job post and credit Remotive. Twice a day is plenty. And never let your agent apply or email employers on its own.</div>
+
+      <h4>Build it in 4 weeks</h4>
+      <ol class="mile">
+        <li><b>Week 1</b>Write your profile with the template below. Then pull jobs from one source into a sheet, with no AI yet: title, company, link, date and description. You've just used an API.</li>
+        <li><b>Week 2</b>Add the AI step. For each job, send your profile and the job to the scoring prompt and get JSON back. Score 10 jobs by hand first and compare: if the AI's scores don't match your gut, fix your profile or the prompt.</li>
+        <li><b>Week 3</b>Automate it. Run it on a schedule twice a day, skip job links you've already seen, keep jobs scoring 70 or above, and send yourself one daily email with the top 3 and a draft 3-line intro for each. You decide what to send.</li>
+        <li><b>Week 4</b>Add the skill gap report. Once a week, count the <code>missing_skills</code> across every job you scored and list your top 5. That's your learning plan for next month, straight from real job posts.</li>
+      </ol>
+
+      <h4>Starter kit</h4>
+      <div class="part-head" style="margin-top:12px"><h3>Your profile</h3><span>profile.md</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>Target roles: [e.g. data analyst, operations analyst]
+Level: [student / 0-2 years / 3-5 years]
+Skills I'm strong in: [e.g. Excel, SQL basics, writing reports]
+Skills I'm learning: [e.g. Python, n8n]
+Must haves: [remote, location, minimum salary, visa sponsorship]
+Deal breakers: [e.g. 5+ years required, unpaid, commission only]
+Proof I can show: [projects, portfolio links]</pre></div>
+
+      <div class="part-head"><h3>Scoring prompt</h3><span>returns JSON</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>You are a careful career coach. Score how well this job fits the candidate.
+Use only the profile and the job post. Do not guess facts that aren't there.
+
+PROFILE:
+[paste profile.md]
+
+JOB POST:
+[paste title, company and description]
+
+Reply with only this JSON:
+{
+  "fit_score": 0-100,
+  "matching_skills": ["..."],
+  "missing_skills": ["..."],
+  "deal_breakers_found": ["..."],
+  "level_match": "too junior | good fit | too senior",
+  "why": "one sentence",
+  "intro_draft": "3 sentences the candidate could send, using only true facts from the profile"
+}</pre></div>
+
+      <div class="part-head"><h3>Claude Code build prompt</h3><span>coding route</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>Build me a Python "job scout" I can run on my laptop. Explain each step as you go, I'm learning.
+1. Fetch new jobs from https://remotive.com/api/remote-jobs (at most twice a day) and the RSS feed https://weworkremotely.com/remote-jobs.rss.
+2. Save every job to a local SQLite database, keyed by job URL, so the same job is never scored twice.
+3. For each new job, send my profile.md and the job to the Claude API with my scoring prompt, and validate the JSON that comes back. Retry once if it's invalid.
+4. Write a daily report (report.md) with the top 3 jobs scoring 70+, the original link and source for each, and the intro draft.
+5. Add a weekly "skill gap" command that counts missing_skills across all scored jobs and prints my top 5.
+Rules: read the API key from an environment variable, never put it in the code. Never apply or email anyone automatically. Log how many API calls each run makes.</pre></div>
+
+      <h4>Level up</h4>
+      <ul class="res">
+        <li>Add a second AI check that flags scam-looking posts: upfront fees, vague company, pay that's too good.</li>
+        <li>Chart your skill gap week by week and watch it shrink as you learn.</li>
+        <li>Make the n8n workflow send the digest to Telegram or Slack instead of email.</li>
+      </ul>
+
+      <h4>Show it off</h4>
+      <p style="margin:0">Share a screenshot of your workflow and one line: something like <em>"My agent read 300 job posts this month. The top skill I was missing was SQL, so that's what I learned next."</em> It shows automation, AI, data and self-direction in one go.</p>
+    </article>
+
+    <!-- PROJECT 3 -->
+    <article class="proj" id="p3">
+      <div class="ptag"><span class="r">Project 03</span><span>Physical economy</span><span>Any level</span></div>
+      <h3 class="display">Voice-to-Handover</h3>
+      <p class="one">Speak a one-minute voice note after a shift, a site visit or a class, and get back a clean, structured report that you check before it goes anywhere.</p>
+      <p class="pwhy"><strong>Why this one:</strong> it's exactly the point of the reel. AI does the paperwork, and the nurse, builder or teacher stays in charge of the actual work. It also teaches the hardest part of real-world AI: privacy, safety and never letting AI add things you didn't say.</p>
+
+      <h4>Pick your template</h4>
+      <ul class="res">
+        <li><strong>Nursing:</strong> SBAR, Situation, Background, Assessment, Recommendation. It's a standard way to hand over a patient. See the <a href="https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation" target="_blank" rel="noopener">IHI SBAR tool</a>.</li>
+        <li><strong>Construction:</strong> daily site report: weather, crew, work done, delays, safety issues, materials needed.</li>
+        <li><strong>Teaching:</strong> lesson reflection: what was taught, what worked, who struggled, what to change next time.</li>
+        <li><strong>Care work:</strong> visit log: tasks done, how the person seemed, anything to escalate, next visit.</li>
+      </ul>
+
+      <h4>What you'll learn</h4>
+      <ul class="learn">
+        <li>How speech-to-text works, and where it fails: names, numbers, medical terms, accents</li>
+        <li>Why fixed templates like SBAR exist, and how to make AI fill one</li>
+        <li>Guardrails: stopping AI from adding anything you didn't say</li>
+        <li>Testing with tricky notes before you trust a tool</li>
+        <li>Privacy: knowing where your audio goes, and keeping it on your device</li>
+        <li>Why a person always signs off the final report</li>
+      </ul>
+
+      <h4>Tools</h4>
+      <ul class="res">
+        <li>No-code route: your phone's dictation plus Claude or ChatGPT, with the prompt below saved as a Project or custom instructions</li>
+        <li>Coding route: a small local web app built with Claude Code</li>
+        <li>Private route: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener">Whisper</a> or <a href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a> for speech-to-text and <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a> for the AI step, all running on your own laptop, so the audio never leaves it</li>
+      </ul>
+      <div class="warn"><b>Practise with made-up notes only.</b> Never record or paste real patient, client or student details into an AI tool your employer hasn't approved. Note that in some browsers, built-in speech recognition <a href="https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">sends your audio to an online service</a>. That's why the private route exists.</div>
+
+      <h4>Build it in 4 weeks</h4>
+      <ol class="mile">
+        <li><b>Week 1</b>Pick your template. Write 10 made-up practice notes the way you'd really say them, including tricky ones: mumbled, full of abbreviations, contradicting itself, a safety issue buried at the end.</li>
+        <li><b>Week 2</b>Build the prompt below and run all 10 notes. Score each result: did it miss anything, add anything, or bury a safety issue? Fix the prompt until it passes all 10.</li>
+        <li><b>Week 3</b>Add your voice. Dictate the notes instead of typing them. List every word speech-to-text got wrong, like drug names, numbers or site terms, and add a glossary of your workplace words to the prompt.</li>
+        <li><b>Week 4</b>Build the app version with Claude Code, or keep the no-code version. Time yourself writing 5 reports by hand versus with your tool. That before-and-after is your result.</li>
+      </ol>
+
+      <h4>Starter kit</h4>
+      <div class="part-head" style="margin-top:12px"><h3>The handover prompt</h3><span>with guardrails</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>You turn spoken notes into a [SBAR handover / daily site report / lesson reflection / care visit log].
+Use these headings: [list your template headings].
+
+Rules:
+1. Use only what is in the notes. Never add facts, numbers, diagnoses or advice.
+2. Keep every number, time and dose exactly as spoken.
+3. If something is unclear or might be a transcription mistake, write it and add [CHECK].
+4. If anything sounds like a safety issue (a fall, pain, an injury, a hazard, a missed dose), put it at the very top under "FLAGS".
+5. If a heading has no information, write "Not mentioned". Do not fill it in.
+
+Workplace words that speech-to-text often gets wrong: [your glossary]
+
+My notes:
+[paste or dictate your notes]</pre></div>
+
+      <div class="part-head"><h3>3 practice notes</h3><span>made up, to test your prompt</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>NOTE 1 (nursing): "Bed four, Mr K, came in Tuesday with the chest infection, on IV antibiotics, obs stable today, temp 37.9 at six, he's eating a bit better. Oh and he was a bit unsteady going to the bathroom at two, nearly went over, we put the call bell closer."
+
+NOTE 2 (construction): "Day was mostly dry, rain after three. Six on site plus the two sparkies. Second floor slab poured, east stairs formwork started. Waiting on rebar delivery, supplier says Thursday. One of the lads cut his hand on the formwork, first aid done, logged it."
+
+NOTE 3 (teaching): "Year 8 fractions, lesson two. Starter went well, most got equivalent fractions. Lost them on mixed numbers, maybe five or six kids. Priya and the back table finished early, need extension work. Next time do the visual model before the method."</pre></div>
+      <p class="trans">A good result puts the near-fall in note 1 and the cut hand in note 2 under FLAGS, and doesn't invent a diagnosis, a delivery date or a reason the students struggled.</p>
+
+      <div class="part-head"><h3>Claude Code build prompt</h3><span>coding route</span></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre>Build me a small local web app called Voice-to-Handover. Explain each step, I'm learning.
+- One page with a big record button. When I stop, transcribe the audio on my laptop with whisper.cpp (or openai-whisper), so audio never leaves my computer.
+- Show the transcript so I can fix mistakes before anything else happens.
+- Then send only the corrected text to an AI model with my handover prompt (put the prompt in prompt.txt so I can edit it). Support both the Claude API and a local Ollama model, chosen in a settings file.
+- Show the result as an editable form with my template headings, FLAGS at the top in red, and [CHECK] items highlighted.
+- Buttons: Copy and Download as text. No database, no saving recordings.
+- Keep any API key in an environment variable on the server side, never in the web page.
+Then write a test that runs my 3 practice notes through the prompt and checks the safety issues appear under FLAGS.</pre></div>
+
+      <h4>Level up</h4>
+      <ul class="res">
+        <li>Make it fully offline with whisper.cpp and Ollama, and explain why that matters for privacy.</li>
+        <li>Add a second template and let the user pick one.</li>
+        <li>Show it to someone who does the job for real and ask what they'd change.</li>
+      </ul>
+
+      <h4>Show it off</h4>
+      <p style="margin:0">Record a 30-second demo: messy voice note in, clean report out, with the safety flag at the top. Add one line: something like <em>"Paperwork went from 12 minutes to 3, and I still check every report."</em> (with your own numbers) That's the future of work the report describes, in one clip.</p>
+    </article>
+
+    <!-- PROMPT LIBRARY -->
     <div class="part-head"><h3>Prompt 1 · Give AI the right task</h3><span>use every day</span></div>
     <div class="code"><button class="copy" type="button">Copy</button><pre>You are helping me with: [the task].
 About me: [your role, level and what you know already].
@@ -479,24 +752,6 @@ If anything is unclear, ask me up to 3 questions before you start.</pre></div>
 
 Answer to check:
 [paste the answer]</pre></div>
-
-    <div class="part-head"><h3>Prompt 3 · Weekly report</h3><span>digital project</span></div>
-    <div class="code"><button class="copy" type="button">Copy</button><pre>Here is my data for this week:
-[paste the rows from your sheet]
-
-Write a short weekly report with:
-1. The 3 most important numbers and how they changed from last week.
-2. What went well and what didn't.
-3. Three actions for next week.
-Use only the data above. If something can't be worked out from the data, say so instead of guessing.</pre></div>
-
-    <div class="part-head"><h3>Prompt 4 · Paperwork helper</h3><span>physical project</span></div>
-    <div class="code"><button class="copy" type="button">Copy</button><pre>I work as a [your job]. Turn my rough notes into a clear [handover / report / checklist / lesson plan].
-Keep it short, use the headings my workplace uses: [list headings].
-Don't add anything that isn't in my notes. Mark anything unclear with [CHECK].
-
-My notes (no names or personal details):
-[paste your notes]</pre></div>
   </div>
 </section>
 
@@ -506,8 +761,8 @@ My notes (no names or personal details):
     <span class="eyebrow">Good to know</span>
     <h2 class="display">Before you plan your career</h2>
     <div class="note"><b>These are employer expectations, not guarantees.</b> The report is based on a survey of more than 1,500 employers with 24 million workers, plus labour data. It doesn't cover small businesses or informal work.</div>
-    <div class="note"><b>AI alone barely changes the total.</b> The WEF expects AI to create and displace a similar number of jobs, a net gain of about 0.4 million. The big change is <em>which</em> jobs, and what skills they need.</div>
-    <div class="note"><b>Degrees matter less, skills matter more.</b> Only 23% of employers now see university degrees as a key way to assess skills, about half the 2023 level. Projects and apprenticeships count more.</div>
+    <div class="note"><b>AI alone barely changes the total.</b> The WEF expects AI to create about 19 million jobs and displace about 18 million. The big change is <em>which</em> jobs, and what skills they need.</div>
+    <div class="note"><b>Degrees matter less, proof matters more.</b> Less than a quarter of employers count university degrees among the most relevant ways to assess skills by 2032. A finished project you can show counts.</div>
     <div class="note"><b>Programming isn't dead, but it's changing.</b> 24% of employers expect programming skills to be used less. Coding plus AI plus knowing a field is the safer bet.</div>
   </div>
 </section>
@@ -517,11 +772,11 @@ My notes (no names or personal details):
   <div class="wrap">
     <div class="cta-card">
       <span class="eyebrow">Start today</span>
-      <h3 class="display">Take skill 1 for free</h3>
-      <p>Start the AI Fluency course today, then follow the 4-week plan one week at a time.</p>
+      <h3 class="display">Pick your project</h3>
+      <p>Choose one of the 3 projects, start the AI Fluency course, and follow the 4-week plan one week at a time.</p>
       <div class="btn-row">
-        <a class="btn" href="https://academy.claude.com/courses/ai-fluency-framework-foundations" target="_blank" rel="noopener">Start the course</a>
-        <a class="btn ghost" href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/" target="_blank" rel="noopener">WEF report</a>
+        <a class="btn" href="#projects">Choose a project</a>
+        <a class="btn ghost" href="https://academy.claude.com/courses/ai-fluency-framework-foundations" target="_blank" rel="noopener">Start skill 1</a>
       </div>
     </div>
 
